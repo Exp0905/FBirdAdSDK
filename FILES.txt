@@ -20,6 +20,7 @@ XCFramework/FBirdAdSDK.xcframework/Info.plist
 XCFramework/FBirdAdSDK.xcframework/ios-arm64/FBirdAdSDK.framework/FBirdAdSDK
 XCFramework/FBirdAdSDK.xcframework/ios-arm64/FBirdAdSDK.framework/Headers/FBirdAdSDK.h
 XCFramework/FBirdAdSDK.xcframework/ios-arm64/FBirdAdSDK.framework/Headers/FBirdAdSDKAdResponseModel.h
+XCFramework/FBirdAdSDK.xcframework/ios-arm64/FBirdAdSDK.framework/Headers/FBirdAdSDKCAIDInfoBuilder.h
 XCFramework/FBirdAdSDK.xcframework/ios-arm64/FBirdAdSDK.framework/Headers/FBirdAdSDKManager.h
 XCFramework/FBirdAdSDK.xcframework/ios-arm64/FBirdAdSDK.framework/Headers/FBirdAdSDKView.h
 XCFramework/FBirdAdSDK.xcframework/ios-arm64/FBirdAdSDK.framework/Info.plist
@@ -27,6 +28,7 @@ XCFramework/FBirdAdSDK.xcframework/ios-arm64/FBirdAdSDK.framework/Modules/module
 XCFramework/FBirdAdSDK.xcframework/ios-arm64_x86_64-simulator/FBirdAdSDK.framework/FBirdAdSDK
 XCFramework/FBirdAdSDK.xcframework/ios-arm64_x86_64-simulator/FBirdAdSDK.framework/Headers/FBirdAdSDK.h
 XCFramework/FBirdAdSDK.xcframework/ios-arm64_x86_64-simulator/FBirdAdSDK.framework/Headers/FBirdAdSDKAdResponseModel.h
+XCFramework/FBirdAdSDK.xcframework/ios-arm64_x86_64-simulator/FBirdAdSDK.framework/Headers/FBirdAdSDKCAIDInfoBuilder.h
 XCFramework/FBirdAdSDK.xcframework/ios-arm64_x86_64-simulator/FBirdAdSDK.framework/Headers/FBirdAdSDKManager.h
 XCFramework/FBirdAdSDK.xcframework/ios-arm64_x86_64-simulator/FBirdAdSDK.framework/Headers/FBirdAdSDKView.h
 XCFramework/FBirdAdSDK.xcframework/ios-arm64_x86_64-simulator/FBirdAdSDK.framework/Info.plist

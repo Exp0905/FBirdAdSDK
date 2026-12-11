@@ -90,7 +90,7 @@ typedef void(^FBirdAdUserActionCallback)(FBirdAdUserActionType actionType);
 - (void)closeAdView;
 /// 处理摇一摇事件
 - (void)handleShakeEvent;
-/// Shared motion lifecycle; sws is a gravity-normalized threshold, NaN disables it.
+/// Shared motion lifecycle, configured internally from the ad response.
 - (void)startMotionDetection;
 - (void)stopMotionDetection;
 //自渲染点击事件

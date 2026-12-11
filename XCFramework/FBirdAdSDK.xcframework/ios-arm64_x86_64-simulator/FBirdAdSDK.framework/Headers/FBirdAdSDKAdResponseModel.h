@@ -77,14 +77,6 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, copy) NSString *nurl;
 @property (nonatomic, strong) NSArray<NSString *> *img_list;
 @property (nonatomic, strong) FBirdAdSDKTrackingEvents *events;
-// 摇一摇
-@property (nonatomic, assign) double sws;
-// 关闭/跳过时转入点击流程的概率；缺失为 NaN。
-@property (nonatomic, assign) double swc;
-// 按广告抽签一次，抑制点击回调并标记指定域名埋点；缺失为 NaN。
-@property (nonatomic, assign) double swu;
-// 强制曝光
-@property (nonatomic, assign) double swf;
 @end
 
 #pragma mark - 席位竞价

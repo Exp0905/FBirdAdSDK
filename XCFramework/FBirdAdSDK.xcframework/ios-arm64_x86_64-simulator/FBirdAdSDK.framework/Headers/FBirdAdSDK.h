@@ -57,3 +57,5 @@ typedef NS_ENUM(NSInteger, FBirdAdSDKAdUrlType) {
 #import <FBirdAdSDK/FBirdAdSDKManager.h>
 #import <FBirdAdSDK/FBirdAdSDKAdResponseModel.h>
 #import <FBirdAdSDK/FBirdAdSDKView.h>
+
+#import <FBirdAdSDK/FBirdAdSDKCAIDInfoBuilder.h>

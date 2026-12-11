@@ -1,10 +1,20 @@
 # FBirdAdSDK iOS 二进制发行包
 
-版本：1.4.3。最低 iOS 13.0。
+版本：1.4.4。最低 iOS 13.0。
 
-1.4.3 构建说明：使用 Xcode 15.4 编译。真机 arm64 最低 iOS 13.0；模拟器 x86_64 最低 iOS 13.0，模拟器 arm64 最低 iOS 14.0。Demo 最低 iOS 15。旧系统真机上的广告加载、展示和统计仍需联调验证。
+1.4.4 构建说明：使用 Xcode 15.4 编译。真机 arm64 最低 iOS 13.0；模拟器 x86_64 最低 iOS 13.0，模拟器 arm64 最低 iOS 14.0。Demo 最低 iOS 15。旧系统真机上的广告加载、展示和统计仍需联调验证。
 
 同一个静态 `FBirdAdSDK.xcframework` 包含 FBird 广告核心、Taku adapter 与 GroMore adapter，不包含官方聚合 SDK 的实现或资源。
+
+## 1.4.4 更新
+
+- 新增核心初始化、宿主审核开关、自动 CAID 与参数不变时持续有效的本地缓存。
+- 广告请求统一为 `/api/sdk/request`，CAID 为 `/api/sdk/caid`，沿用 AES 协议。
+- `loadAdViewsWithTagID:adtype:requestCount:completion:` 不再接收外部 CAID。
+- 普通模板实际可见后才回调展示和发送常规曝光；点击跳转不等待监测响应。
+- 双聚合由宿主比价，仅展示胜出广告；两侧共用宿主隐私设置。
+
+已知限制：关闭后不要复用开屏/插屏对象；部分跳过/摇动/确认退出事件和聚合失败映射仍存在差异。详见 Release 附件中的 1.4.4 接入文档。旧系统真机和真实投放尚未完成本次验证。
 
 ## 1.4.3 激励视频修复
 
@@ -15,14 +25,14 @@
 
 ## CocoaPods
 
-在本发行目录已提交到 GitHub 且创建 `1.4.3` 标签后，宿主添加：
+在本发行目录已提交到 GitHub 且创建 `1.4.4` 标签后，宿主添加：
 
 ```ruby
 platform :ios, '13.0'
 use_frameworks!
 
 target 'YourApp' do
-  pod 'FBirdAdSDK', :git => 'https://github.com/Exp0905/FBirdAdSDK.git', :tag => '1.4.3'
+  pod 'FBirdAdSDK', :git => 'https://github.com/Exp0905/FBirdAdSDK.git', :tag => '1.4.4'
   # 使用 Taku 时添加：
   # pod 'AnyThinkiOS', '6.6.20'
   # 使用 GroMore 时添加：
